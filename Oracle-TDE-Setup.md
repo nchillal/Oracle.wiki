@@ -1,4 +1,3 @@
-## Oracle TDE Setup
 ### Get the DB_UNIQUE_NAME
 
 In PR/HA/DP/DS
